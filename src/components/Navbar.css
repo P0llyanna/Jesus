@@ -1,0 +1,95 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  padding: clamp(0.75rem, 2vw, 1.1rem) clamp(1rem, 4vw, 2.5rem);
+  background: linear-gradient(
+    to bottom,
+    rgba(111, 16, 26, 0.72) 0%,
+    rgba(111, 16, 26, 0.42) 65%,
+    rgba(111, 16, 26, 0) 100%
+  );
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.navbar__nav {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(0.75rem, 2vw, 1.15rem);
+}
+
+.navbar__btn {
+  font-family: var(--font-sans);
+  font-size: clamp(0.88rem, 1.1vw, 0.98rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  min-height: 42px;
+  padding: 0.6rem 1.45rem;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.navbar__btn:focus-visible {
+  outline: 2px solid var(--gold-300);
+  outline-offset: 3px;
+}
+
+.navbar__btn--secondary {
+  background-color: rgba(111, 16, 26, 0.55);
+  color: var(--cream-50);
+  border: 1.5px solid rgba(255, 253, 247, 0.72);
+  box-shadow: 0 4px 14px rgba(44, 18, 21, 0.22);
+}
+
+.navbar__btn--secondary:hover {
+  transform: translateY(-1px);
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: var(--crimson-700);
+  box-shadow: 0 8px 22px rgba(44, 18, 21, 0.34);
+}
+
+.navbar__btn--primary {
+  background-color: var(--cream-50);
+  color: var(--crimson-700);
+  border: 1.5px solid var(--cream-50);
+  box-shadow: 0 6px 18px rgba(44, 18, 21, 0.28);
+}
+
+.navbar__btn--primary:hover {
+  transform: translateY(-1px);
+  background-color: var(--crimson-700);
+  border-color: var(--crimson-700);
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(44, 18, 21, 0.34);
+}
+
+@media (max-width: 640px) {
+  .navbar__nav {
+    justify-content: center;
+  }
+
+  .navbar__btn {
+    padding: 0.55rem 1.2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar__btn {
+    transition: none;
+  }
+}

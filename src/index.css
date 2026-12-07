@@ -1,0 +1,39 @@
+:root {
+  --crimson-900: #6f101a;
+  --crimson-800: #8c1722;
+  --crimson-700: #a81e2b;
+  --crimson-600: #bf2836;
+  --page-bg: #9b1a25;
+  --cream-50: #fffdf7;
+  --cream-100: #faf6ec;
+  --cream-200: #f2ead8;
+  --gold-400: #e8be6b;
+  --gold-300: #f3d58d;
+  --ink-dark: #2c1215;
+
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  font-family: var(--font-sans);
+  background-color: var(--page-bg);
+  color: var(--cream-50);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}

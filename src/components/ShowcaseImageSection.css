@@ -1,0 +1,174 @@
+.showcase-section {
+  width: 100%;
+  background-color: var(--page-bg);
+  padding: clamp(2.5rem, 6vw, 5rem) clamp(1rem, 4vw, 2rem);
+  scroll-margin-top: 4.5rem;
+}
+
+.showcase-section__container {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.showcase-section__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.showcase-section__overlay {
+  position: absolute;
+  top: 11%;
+  left: 16%;
+  right: 16%;
+  bottom: 39%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nativity-form-wrap {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nativity-form__title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(0.95rem, 3.4vw, 1.75rem);
+  line-height: 1.18;
+  text-align: center;
+  color: var(--crimson-700);
+  letter-spacing: -0.01em;
+}
+
+.nativity-form__rule {
+  width: clamp(48px, 14vw, 88px);
+  height: 2px;
+  margin: clamp(0.35rem, 1.1vw, 0.7rem) 0 clamp(0.5rem, 1.6vw, 1.15rem);
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--gold-400) 50%,
+    transparent 100%
+  );
+}
+
+.nativity-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.35rem, 1.2vw, 0.85rem);
+}
+
+.nativity-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.15rem, 0.5vw, 0.32rem);
+}
+
+.nativity-form__label {
+  font-family: var(--font-sans);
+  font-size: clamp(0.65rem, 1.6vw, 0.84rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--crimson-800);
+}
+
+.nativity-form__input {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: clamp(0.75rem, 1.8vw, 0.95rem);
+  color: var(--ink-dark);
+  background-color: rgba(255, 253, 247, 0.88);
+  border: 1.5px solid rgba(168, 30, 43, 0.28);
+  border-radius: clamp(6px, 1.4vw, 10px);
+  padding: clamp(0.32rem, 1vw, 0.65rem) clamp(0.5rem, 1.5vw, 0.85rem);
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.nativity-form__input::placeholder {
+  color: rgba(44, 18, 21, 0.42);
+}
+
+.nativity-form__input:focus {
+  background-color: #ffffff;
+  border-color: var(--crimson-700);
+  box-shadow: 0 0 0 3px rgba(168, 30, 43, 0.14);
+}
+
+.nativity-form__submit {
+  margin-top: clamp(0.25rem, 1vw, 0.6rem);
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: clamp(0.75rem, 1.8vw, 0.96rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--cream-50);
+  background-color: var(--crimson-700);
+  border: 1.5px solid var(--crimson-700);
+  border-radius: 999px;
+  padding: clamp(0.4rem, 1.1vw, 0.72rem) 1.25rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.nativity-form__submit:hover {
+  background-color: var(--crimson-900);
+  border-color: var(--crimson-900);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(111, 16, 26, 0.28);
+}
+
+.nativity-form__submit:focus-visible {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 2px;
+}
+
+.nativity-form__success {
+  width: 100%;
+  text-align: center;
+  padding: clamp(0.75rem, 2.5vw, 1.5rem);
+  border-radius: 12px;
+  background-color: rgba(255, 253, 247, 0.85);
+  border: 1.5px solid rgba(232, 190, 107, 0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.nativity-form__success-heading {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(0.95rem, 2.6vw, 1.35rem);
+  color: var(--crimson-700);
+}
+
+.nativity-form__success-text {
+  font-family: var(--font-sans);
+  font-size: clamp(0.75rem, 1.8vw, 0.95rem);
+  color: var(--ink-dark);
+  line-height: 1.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nativity-form__input,
+  .nativity-form__submit {
+    transition: none;
+  }
+}

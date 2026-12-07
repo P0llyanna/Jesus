@@ -1,0 +1,35 @@
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.snowfall__flake {
+  position: absolute;
+  top: -16px;
+  border-radius: 999px;
+  background-color: var(--cream-50);
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translateY(-10px) translateX(0);
+  }
+  50% {
+    transform: translateY(50vh) translateX(14px);
+  }
+  100% {
+    transform: translateY(105vh) translateX(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall__flake {
+    animation: none;
+  }
+}
